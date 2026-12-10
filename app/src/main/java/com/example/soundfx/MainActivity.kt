@@ -50,7 +50,7 @@ class MainActivity : AppCompatActivity() {
     private val playbackCallback = object : AudioManager.AudioPlaybackCallback() {
         override fun onPlaybackConfigChanged(configs: MutableList<AudioPlaybackConfiguration>?) {
             super.onPlaybackConfigChanged(configs)
-            val activeConfig = configs?.firstOrNull { it.isActive } ?: return
+            val activeConfig = configs?.firstOrNull() ?: return
             activeSessionId = extractSessionId(activeConfig)
             if (switchGlobalEq.isChecked && AudioEqController.getConnectedHeadphoneName(this@MainActivity) != null) {
                 applyCurrentEq()
