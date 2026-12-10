@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sound Effects</string>
+    <string name="accessibility_desc">Allows Sound Effects to remap hardware volume buttons to media playback controls when headphones are connected.</string>
+    <string name="section_assign_buttons">ASSIGN BUTTONS</string>
+    <string name="section_audio_settings">AUDIO SETTINGS</string>
+    <string name="section_choose_headphones">CHOOSE HEADPHONES TYPE</string>
+    <string name="headphone_status_disconnected">No earphones or headphones connected</string>
+    <string name="headphone_status_connected">Connected: %1$s</string>
+</resources>
